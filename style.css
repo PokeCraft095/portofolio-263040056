@@ -2,6 +2,7 @@
 :root {
     --bg-main: #272727;
     --bg-alt: #565656;
+    --nav-bar: #560085;
 }
 * {
     margin: 0px;
@@ -19,18 +20,38 @@ body {
 }
 
 .nav-bar {
-    background-color: #250B47;
+    background-color: var(--nav-bar);
     width: 100%;
     padding: 10px 15px;
     position: fixed;
     top: 0;
     z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
 }
 
 .nav-bar .nav-logo {
-    float: left;
-    color: aqua;
-    font-size: 30px;
+    text-align: center;
+    color: white;
+    font-size: 50px;
     text-decoration: none;
     letter-spacing: 1px;
+}
+
+.nav-bar .nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+li {
+    
+}
+
+.main-content {
+    padding-top: 50px;
 }
