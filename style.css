@@ -3,6 +3,7 @@
     --bg-main: #272727;
     --bg-alt: #565656;
     --nav-bar: #560085;
+    --font-1: #f5f5f5;
 }
 * {
     margin: 0px;
@@ -14,7 +15,7 @@ body {
     font-family: "DotGothic16", "VT323";
     font-weight: bold;
     background-color: var(--bg-main);
-    color: #f5f5f5;
+    color: var(--font-1);
     min-height: 100vh;
     letter-spacing: 1px;
 }
@@ -36,7 +37,7 @@ body {
 
 .nav-bar .nav-logo {
     text-align: center;
-    color: white;
+    color: var(--font-1);
     font-size: 50px;
     text-decoration: none;
     letter-spacing: 1px;
@@ -48,8 +49,14 @@ body {
     gap: 20px;
 }
 
-li {
-    
+.nav-bar .nav-menu li {
+    display: inline-block;
+    margin: 5px 0;
+}
+
+.nav-bar .nav-menu li a {
+    color: var(--font-1);
+    text-decoration: none;
 }
 
 .main-content {
